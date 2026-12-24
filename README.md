@@ -9,7 +9,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=560&lines=Etudiante%20Business%20Analytics;Data%20%2F%20ML%20enthusiast;Web%20Developer%20-%20React%20and%20TypeScript;Python%20-%20scikit-learn%20-%20Streamlit)](https://git.io/typing-svg)
 
 <img src="https://img.shields.io/badge/-Master%20Business%20Analytics-0F172A?style=flat-square&labelColor=0F172A&color=22D3EE" height="24" />
-<img src="https://img.shields.io/badge/-Tunis%20%2F%20Bizerte%2C%20Tunisie-0F172A?style=flat-square&labelColor=0F172A&color=22D3EE" height="24" />
+<img src="https://img.shields.io/badge/-Tunis%20%2F%20%2C%20Tunisie-0F172A?style=flat-square&labelColor=0F172A&color=22D3EE" height="24" />
 <img src="https://img.shields.io/badge/-Esprit%20School%20of%20Business-0F172A?style=flat-square&labelColor=0F172A&color=22D3EE" height="24" />
 
 </div>
@@ -35,7 +35,7 @@ Machine Learning · BI · Power BI · Finance
 En recherche de stage PFE (fév. 2027)
 
 **Langues**
-Français · Arabe · Anglais · Allemand
+Anglais · Français · Arabe · Allemand
 
 </td>
 </tr>
