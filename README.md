@@ -1,6 +1,10 @@
 ![banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a237e,100:1565c0&height=180&section=header&text=Kenza%20Zaatir&fontSize=38&fontColor=ffffff&animation=fadeIn)
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/KenzaZaatir/KenzaZaatir/main/assets/avatar-glow.png" width="180" alt="Kenza Zaatir" />
+</p>
+
+<p align="center">
   <a href="https://github.com/KenzaZaatir">
     <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=500&size=22&duration=3000&pause=1000&color=1565C0&center=true&vCenter=true&width=600&lines=Business+Analytics+%7C+Data+%26+ML;React+%2B+Python%2C+du+notebook+au+d%C3%A9ploiement;Soukna+%7C+Heart+Disease+Predictor+%7C+6+Chapeaux" alt="Typing SVG" />
   </a>
